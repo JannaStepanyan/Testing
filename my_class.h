@@ -1,12 +1,15 @@
 #pragma once
 
-
+template<typename T>
 class MY_CLASS
 {
 public:
-    MY_CLASS (int a);
+    MY_CLASS (T a);
     void func_print();
    
 private:
-    int m_val;
+    T m_val;
 };
+
+
+#include "my_class.cpp"

@@ -1,4 +1,4 @@
-#include "my_class.h"
+//#include "my_class.h"
 #include <iostream>
 
 /*
@@ -16,13 +16,15 @@ private:
 
  * */
 
-MY_CLASS::MY_CLASS(int arg) 
+template<typename T>
+MY_CLASS<T>::MY_CLASS(T arg) 
     : m_val(arg)
 {
 
 } 
 
-void MY_CLASS::func_print()
+template<typename T>
+void MY_CLASS<T>::func_print()
 {
     std::cout << m_val;
 }
