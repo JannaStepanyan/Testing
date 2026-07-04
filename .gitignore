@@ -1,6 +1,6 @@
 # Prerequisites
 *.d
-
+*.out
 # Compiled Object files
 *.slo
 *.lo
@@ -36,7 +36,6 @@
 
 # Executables
 *.exe
-*.out
 *.app
 
 # Build directories
